@@ -1,6 +1,6 @@
 # Awesome-Embedded-Payroll-API
 
-# Top Embedded Payroll API Ecosystem
+## Top Embedded Payroll API Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Payroll Infrastructure, Tax Filing Automation & Self-Hosted Payroll Engines*  
