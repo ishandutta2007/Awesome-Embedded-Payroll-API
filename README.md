@@ -6,7 +6,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Embedded-Payroll-API/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Payroll-API/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Embedded-Payroll-API?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Payroll-API/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Embedded-Payroll-API?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follo" /></a>
 </p>
 
@@ -49,18 +49,18 @@ The **embedded payroll** sector sits at the intersection of the **$100.2B+ embed
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **Full-featured open-source HR and payroll software built on the Frappe Framework.** Includes salary structures, payroll entry, tax slabs, leave/attendance integration, and multi-currency support—ideal for teams wanting a complete self-hosted HR & payroll suite.
 
-- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   **Open-source HR management system with built-in payroll calculation.** Covers attendance, leave, asset management, and automated payslip generation with configurable allowances and deductions.
 
-- **[Payroll Engine](https://github.com/payrollengine/payrollengine)** [![GitHub stars](https://img.shields.io/github/stars/payrollengine/payrollengine?style=social&color=white)](https://github.com/payrollengine/payrollengine/stargazers)  
+- **[Payroll Engine](https://github.com/payrollengine/payrollengine)** [![GitHub_Stars](https://img.shields.io/github/stars/payrollengine/payrollengine?style=social&color=white)](https://github.com/payrollengine/payrollengine/stargazers)  
   **Open-source (MIT), API-first framework for embedding regulation-driven, multi-country payroll processing.** Self-hosted on Linux, macOS, and Windows. Provides the calculation engine—you supply tax rules, filing integrations, and payment rails.
 
-- **[Nanopay Backend](https://github.com/js-developer-codebase/Nanopay-Backend)** [![GitHub stars](https://img.shields.io/github/stars/js-developer-codebase/Nanopay-Backend?style=social&color=white)](https://github.com/js-developer-codebase/Nanopay-Backend/stargazers)  
+- **[Nanopay Backend](https://github.com/js-developer-codebase/Nanopay-Backend)** [![GitHub_Stars](https://img.shields.io/github/stars/js-developer-codebase/Nanopay-Backend?style=social&color=white)](https://github.com/js-developer-codebase/Nanopay-Backend/stargazers)  
   **Open-source automated payroll SaaS backend for Indian micro-businesses.** Built with Node.js/Express, MongoDB, and BullMQ/Redis; calculates basic, HRA, allowances, and statutory deductions with tenant isolation and Swagger/OpenAPI docs.
 
 - **[mcp-mayo](https://pypi.org/project/mcp-mayo/)**  
@@ -93,3 +93,12 @@ Thank you for visiting **Awesome Embedded Payroll API**! If you found this resou
 ---
 
 **Made for platform engineers, fintech developers, and organizations building embedded payroll infrastructure.**
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Embedded-Payroll-API&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Embedded-Payroll-API_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Embedded-Payroll-API_growth.svg">
+  </picture>
+</a>
